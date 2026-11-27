@@ -45,6 +45,7 @@ export function applyShot(g, shot) {
     g.dist = 2000;
     g.distPx = 2000 * 12;
     g.score = 2450;
+    g.best = 2450;   // posed run is a new best, so best == score
     g.lives = 2;
     g.field = 5;
     g.player.reset();
